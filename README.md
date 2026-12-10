@@ -20,6 +20,16 @@ vercel.json        sends this project's own home address to /qatar/
 - **Links to files must start with `/qatar/`**, e.g. `/qatar/assets/products/kitchen.webp`. A link without it would load the main kolan.world file instead.
 - **Contact email** is `hello@kolan.world` (in `qatar/index.html` and `CONTACT_EMAIL` in `qatar/script.js`). Change both if Qatar has its own address.
 
+## Publishing
+
+Every change saved to the `main` branch of this repository goes live at https://kolan.world/qatar/
+by itself, usually within a minute. No other step is needed.
+
+To edit in the browser: open a file on GitHub, click the pencil icon, make the change, then click
+**Commit changes**. To try something out without publishing it, choose "Create a new branch" when
+committing; that builds a preview link instead of changing the live site (only members of the
+Valyou Vercel team can open preview links).
+
 ## Preview locally
 
 ```bash
